@@ -13,8 +13,6 @@ public class Main {
 
         System.out.println(stud1.toString());
 
-        Student stud2= new Student();
-        Student stud3= new Student();
 
     }
 }
