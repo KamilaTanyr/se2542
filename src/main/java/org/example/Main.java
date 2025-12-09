@@ -10,7 +10,11 @@ public class Main {
         stud1.gpa=4;
         stud1.fullname="Kamila Tanyrbergenova ";
 
-        //stud1.toString();
+
         System.out.println(stud1.toString());
+
+        Student stud2= new Student();
+        Student stud3= new Student();
+
     }
 }
